@@ -3,7 +3,7 @@
    Warm mineral palette · editorial serif + grotesk + mono · fluid type
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@200;300;400&family=Stylish&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@200;300;400;900&display=swap');
 
 :root{
   /* ---- palette ---- */
@@ -183,8 +183,8 @@ p{max-width:60ch}
   font-family:var(--font-mono);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;
   display:flex;flex-direction:column;gap:3px;
 }
-.nav-mark strong { font-family: "Stylish", sans-serif; font-size: 1.7rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: #791B1B; }
-.logo-font { font-family: "Stylish", sans-serif; font-weight: 400; }
+.nav-mark strong { font-family: "Montserrat", sans-serif; font-size: 1.5rem; font-weight: 900; letter-spacing: 0; text-transform: none; color: #791B1B; }
+.logo-font { font-family: "Montserrat", sans-serif; font-weight: 900; }
 
 .nav-links{display:flex;gap:clamp(1rem,2vw,2.2rem);align-items:center}
 .nav-links a{
@@ -877,7 +877,7 @@ p{max-width:60ch}
   box-shadow:0 8px 28px rgba(23,21,18,.14);
 }
 .linkbio-photo img{width:100%;height:100%;object-fit:cover;display:block}
-.linkbio-name{font-family:"Stylish", sans-serif;font-weight:400;font-size:2.6rem;color:var(--burgundy);line-height:1}
+.linkbio-name{font-family:"Montserrat", sans-serif;font-weight:900;font-size:2.6rem;color:var(--burgundy);line-height:1}
 .linkbio-tagline{font-family:var(--font-mono);font-size:var(--fs-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-top:.6rem}
 .linkbio-list{display:flex;flex-direction:column;gap:.7rem;width:100%;margin-top:var(--space-md)}
 .linkbio-link{
