@@ -45,20 +45,37 @@
   }
 }
 @media(min-width:900px){
-  .panels{flex-direction:row;height:min(84vh,860px);min-height:560px}
-  /* Expanding panels, smooth: the image and the text block have a fixed width (the expanded width),
-     so while the panel widens nothing is resized or rewrapped; the panel only reveals more of them. */
-  .panels{--pw:calc((min(100vw - 4rem,1440px) - 1.2rem) * .572)}
-  .panel{height:auto;flex:1 1 0;transition:flex-grow 1s var(--ease);contain:paint}
-  .panels:has(.panel:hover) .panel,.panels:has(.panel:focus-visible) .panel{flex-grow:.75}
-  .panels:has(.panel:hover) .panel:hover,.panels:has(.panel:focus-visible) .panel:focus-visible{flex-grow:2}
-  .panel img{left:50%;right:auto;width:var(--pw);transform:translateX(-50%);transition:transform 1.8s var(--ease);will-change:transform}
-  .panel:hover img,.panel:focus-visible img{transform:translateX(-50%) scale(1.04)}
-  .panel-in{right:auto;width:var(--pw)}
-  .panel h2{white-space:nowrap;font-size:min(3.4rem,calc((min(100vw - 4rem,1440px) - 1.2rem) / 3 / 8.8))}
+  /* Expanding panels without animating width (GPU only).
+     Every panel is always the full expanded width and they overlap like cards (later ones on top).
+     Hover only changes translate: panels slide, so the visible part of each one grows or shrinks.
+     The image slides by half as much so it stays centred in the visible part. Nothing is resized,
+     re-laid-out or rewrapped during the animation. */
+  .panels{display:block;position:relative;height:min(84vh,860px);min-height:560px;overflow:hidden;container-type:inline-size}
+  .panel{
+    --g:.6rem; --T:100cqw;
+    --u:calc((var(--T) - 2 * var(--g)) / 3.5); --e:calc(2 * var(--u)); --c:calc(.75 * var(--u));
+    --v:calc((var(--T) - 2 * var(--g)) / 3);
+    --x1:calc(var(--v) + var(--g)); --x2:calc(2 * var(--v) + 2 * var(--g));
+    position:absolute;top:0;left:0;height:100%;width:var(--e);min-height:0;
+    transition:translate 1s var(--ease);will-change:translate;
+  }
+  .panels:has(.panel:nth-child(1):hover) .panel,.panels:has(.panel:nth-child(1):focus-visible) .panel{--x1:calc(var(--e) + var(--g));--x2:calc(var(--e) + var(--c) + 2 * var(--g))}
+  .panels:has(.panel:nth-child(2):hover) .panel,.panels:has(.panel:nth-child(2):focus-visible) .panel{--x1:calc(var(--c) + var(--g));--x2:calc(var(--c) + var(--e) + 2 * var(--g))}
+  .panels:has(.panel:nth-child(3):hover) .panel,.panels:has(.panel:nth-child(3):focus-visible) .panel{--x1:calc(var(--c) + var(--g));--x2:calc(2 * var(--c) + 2 * var(--g))}
+  .panel:nth-child(1){z-index:1}
+  .panel:nth-child(2),.panel:nth-child(3){width:calc(var(--e) + var(--g));border-left:var(--g) solid var(--bg);box-sizing:border-box}
+  .panel:nth-child(2){z-index:2;translate:calc(var(--x1) - var(--g)) 0}
+  .panel:nth-child(3){z-index:3;translate:calc(var(--x2) - var(--g)) 0}
+  .panel img{inset:0;width:100%;transform:none;transition:translate 1s var(--ease),scale 1.8s var(--ease);will-change:translate}
+  .panel:nth-child(1) img{translate:calc((var(--x1) - var(--g) - var(--e)) / 2) 0}
+  .panel:nth-child(2) img{translate:calc((var(--x2) - var(--x1) - var(--g) - var(--e)) / 2) 0}
+  .panel:nth-child(3) img{translate:calc((var(--T) - var(--x2) - var(--e)) / 2) 0}
+  .panel:hover img,.panel:focus-visible img{transform:none;scale:1.04}
+  .panel h2{white-space:nowrap;font-size:min(3.4rem,calc((100cqw - 1.2rem) / 3 / 8.8))}
   .panel p{opacity:0;transform:translateY(12px);transition:opacity .6s .25s,transform .8s .25s var(--ease);min-height:4.8em}
   .panel:hover p,.panel:focus-visible p{opacity:.85;transform:none}
 }
+@media(min-width:900px) and (prefers-reduced-motion:reduce){.panel,.panel img{transition:none}}
 
 /* ---------- GALLERY HERO ---------- */
 .g-hero{display:grid;gap:var(--space-sm);padding:var(--space-md) 0 var(--space-lg)}
@@ -218,3 +235,6 @@ body.av-page .nav-toggle span{background:#F1EADF}
 .footer-cta{text-wrap:balance}
 @media(max-width:599px){.reel-ui .ob-btn{width:40px;height:40px}.reel-sound{width:auto}.reel-ui{right:10px;bottom:12px}}
 body.av-page :focus-visible,.vw :focus-visible{outline-color:#F1EADF}
+/* Obras pages: solid header instead of backdrop blur, so content animating under it costs nothing (Safari). */
+.site-header{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(241,234,223,.97)}
+body.av-page .site-header{background:rgba(20,18,15,.97)}
