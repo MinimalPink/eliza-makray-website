@@ -34,7 +34,7 @@
     var vis = { h: true, f: false };
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
-        if (e.target === hero) vis.h = e.isIntersecting; /* also on the first screen when the main button is still below it */
+        if (e.target === hero) vis.h = e.isIntersecting || e.boundingClientRect.top > 0;
         else vis.f = e.isIntersecting || e.boundingClientRect.top < 0;
       });
       var on = !vis.h && !vis.f;

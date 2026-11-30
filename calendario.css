@@ -125,5 +125,3 @@
 @media(max-width:959px){.cal-hero .cal-top{order:1}.cal-hero .lede{order:2}.cal-hero .cal-price{order:3}.cal-actions{order:4}.cal-note{order:5}.cal-video{order:6}}
 @media(max-width:480px){.cal-bar b{font-size:var(--fs-label)}.cal-bar b{max-width:9.5rem}}
 .cal-bar .cal-btn{white-space:nowrap}
-/* phone: video right under the headline, on the first screen */
-@media(max-width:959px){.cal-hero{gap:1.2rem}.cal-hero h1{font-size:clamp(1.9rem,1.2rem + 3.4vw,2.6rem)}.cal-hero .cal-top{order:1}.cal-video{order:2;width:min(100%,calc(56svh * 9 / 16))}.cal-hero .cal-price{order:3}.cal-actions{order:4}.cal-note{order:5}.cal-hero .lede{order:6}}
