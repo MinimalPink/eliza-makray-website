@@ -9,7 +9,7 @@ from PIL import Image
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://elizamakray.com'
 C = json.loads((ROOT / 'scripts' / 'calendario-content.json').read_text())
-V = C['from_videos']; P = V['presale']
+V = C['from_videos']; P = V['presale']; D = C['from_pdf']  # her own texts and product facts (PDF)
 E = lambda s: html.escape(s or '', quote=True)
 
 # ---- the one place to change when a checkout exists ----
@@ -52,13 +52,14 @@ def pic(name, alt, sizes, loading='lazy', priority=False):
     return (f'<picture><source type="image/avif" srcset="{R}/{name}-540.avif 540w, {R}/{name}-1080.avif 1080w" sizes="{sizes}">'
             f'<img src="{R}/{name}-540.webp" srcset="{R}/{name}-540.webp 540w, {R}/{name}-1080.webp 1080w" sizes="{sizes}" width="{W}" height="{H}" alt="{E(alt)}" loading="{loading}" decoding="async"{pr}></picture>')
 
-def cta(label, light=False):
+def cta(label, light=False, text=None):
     track = 'whatsapp_click' if BUY_IS_WHATSAPP else 'calendar_checkout_click'
     icon = WAICON if BUY_IS_WHATSAPP else ''
     after = f' data-after-label="{E(AFTER_LABEL)}" data-after-href="{E(AFTER_URL)}"' if BUY_IS_WHATSAPP else ''
     return (f'<a class="cal-btn{" cal-btn--light" if light else ""}" href="{E(BUY_URL)}" target="_blank" rel="noopener" data-track="{track}" data-label="calendario_prevenda_{label}"{after}>'
-            f'{icon}<span>{BUY_LABEL}</span></a>')
+            f'{icon}<span>{text or BUY_LABEL}</span></a>')
 
+price_html = D['price_line'].replace('R$140', '<strong>R$140</strong>', 1)
 H1 = C['h1_html'].replace('<br>UM CICLO', ' UM&nbsp;CICLO', 1).replace('E PRESENÇA', 'E&nbsp;PRESENÇA').replace(' style="color:var(--terracotta);font-style:italic"', '')
 facts = [('8ª', 'A oitava edição do calendário Musas'),
          ('12', 'Doze obras criadas especialmente para essa edição'),
@@ -69,8 +70,9 @@ step_imgs = [(i['src'], i['width'], i['height'], i['alt']) for i in ST['images']
 body = f'''
 <section class="cal-wrap cal-hero">
   <div class="cal-hero-text">
-    <div class="cal-top"><span class="cal-eb">Calendário Musas 2027 <i data-presale>· {PRESALE_LINE}</i></span><h1>{H1}</h1></div>
-    <p class="lede">{C['lede']}</p>
+    <div class="cal-top"><span class="cal-eb">Calendário Musas 2027 <i class="cal-badge" data-presale>{PRESALE_LINE}</i></span><h1>{H1}</h1></div>
+    <p class="lede">{D['lede']}</p>
+    <p class="cal-price">{price_html}</p>
     <div class="cal-actions">{cta('topo')}<a class="cal-link" href="#video" data-play-video>{PLAYI}{PLAY}</a></div>
     <p class="cal-note" data-presale>{PRESALE_NOTE}</p>
   </div>
@@ -86,7 +88,7 @@ body = f'''
 </section>
 
 <section class="cal-wrap cal-story" aria-labelledby="story-h">
-  <div><span class="cal-eb">{S['eyebrow']}</span><h2 id="story-h">{S['title']}</h2><p>{S['text']}</p></div>
+  <div><span class="cal-eb">{S['eyebrow']}</span><h2 id="story-h">{S['title']}</h2>{''.join(f'<p>{t}</p>' for t in D['story'])}</div>
   <figure>{pic('pigmentos', 'Frascos de pigmentos naturais no ateliê de Eliza Makray.', '(min-width:900px) 45vw, 100vw')}</figure>
 </section>
 
@@ -102,27 +104,33 @@ body = f'''
 </section>
 '''
 body += f'<section class="cal-wrap cal-steps" aria-labelledby="mtp-h"><span class="cal-eb">{ST["eyebrow"]}</span><h2 id="mtp-h">{ST["title"]}</h2><div class="cal-step-grid">'
-for it, (src, w, h, alt) in zip(ST['items'], step_imgs):
-    body += f'<article class="cal-step"><figure><img src="/{src}" width="{w}" height="{h}" alt="{E(alt)}" loading="lazy" decoding="async"></figure><span>{it["n"]}</span><h3>{it["title"]}</h3><p>{it["text"]}</p></article>'
+for it, (src, w, h, alt) in zip(D['steps'], step_imgs):
+    body += f'<article class="cal-step"><figure><img src="/{src}" width="{w}" height="{h}" alt="{E(alt)}" loading="lazy" decoding="async"></figure><span>{it["n"]}</span><h3>{it["title"]}</h3>' + ''.join(f'<p>{t}</p>' for t in it['text']) + '</article>'
 body += '</div></section>'
+body += ('<section class="cal-wrap cal-info" aria-labelledby="info-h"><div><span class="cal-eb">Calendário Musas 2027</span>'
+         f'<h2 id="info-h">{D["info_title"]}</h2>{cta("ficha")}</div><dl>'
+         + ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in D['info']) + '</dl></section>')
 closing = C['closing_title'].replace('<br>', ' ')
 body += f'''
 <section class="cal-wrap cal-artist" aria-labelledby="art-h">
   <figure><img src="/assets/portraits/artist-portrait-01.webp" width="1700" height="1133" alt="Retrato de Eliza Makray em seu ateliê." loading="lazy" decoding="async"></figure>
-  <div><span class="cal-eb">{A['eyebrow']}</span><h2 id="art-h">{A['name']}</h2><p>{A['text'][0]}</p><p>{A['text'][1]}</p><a class="cal-link" href="/sobre">Conhecer a trajetória completa {ARROW}</a></div>
+  <div><span class="cal-eb">{A['eyebrow']}</span><h2 id="art-h">{A['name']}</h2><p>{D['artist']}</p><a class="cal-link" href="/sobre">Conhecer a trajetória completa {ARROW}</a></div>
 </section>
 <section class="cal-final" aria-labelledby="fin-h"><div class="cal-wrap cal-final-in">
-  <div style="display:grid;gap:1.4rem;justify-items:start"><span class="cal-eb" style="color:rgba(241,234,223,.75)" data-presale>{PRESALE_LINE}</span><h2 id="fin-h">{closing}</h2>{cta('final', light=True)}<p class="cal-note" data-presale>{PRESALE_NOTE}</p><p class="cal-note">Compre de artistas independentes.</p></div>
+  <div style="display:grid;gap:1.4rem;justify-items:start"><span class="cal-eb" style="color:rgba(241,234,223,.75)" data-presale>{PRESALE_LINE}</span><h2 id="fin-h">{closing}</h2><p class="cal-price cal-price--light">{price_html}</p>{cta('final', light=True)}<p class="cal-note" data-presale>{PRESALE_NOTE}</p><p class="cal-note">Compre de artistas independentes.</p></div>
   <div class="cal-final-media" data-presale><video muted loop playsinline preload="none" data-src="/assets/calendario/video/calendario-musas-2027-prevenda.mp4" poster="{R}/prevenda-poster.webp" width="1080" height="1350" aria-label="Calendário Musas 2027: pré-lançamento começou, {P['from']} a {P['to']}, 7% OFF na pré-venda online"></video></div>
 </div></section>
-<div class="cal-bar"><b>Calendário Musas 2027</b>{cta('barra')}</div>
+<div class="cal-bar"><b>Calendário Musas 2027<small>R$140 + R$25 de envio</small></b>{cta('barra', text='Garantir o meu')}</div>
 '''
 
-desc = 'Calendário Musas 2027: doze meses do universo botânico de Eliza Makray, um ciclo de arte, natureza e presença. Pré-venda de 27.11 a 06.12 com 7% OFF.'
+desc = D['lede'] + ' ' + D['price_line'] + '.'
 title = 'Calendário Musas 2027 — Eliza Makray'
 ld = {'@context': 'https://schema.org', '@type': 'Product', 'name': 'Calendário Musas 2027',
-      'description': C['product_description'], 'image': f'{SITE}/assets/calendario/r/capa-1080.webp',
-      'brand': {'@type': 'Person', 'name': 'Eliza Makray'}}
+      'description': D['lede'], 'image': f'{SITE}/assets/calendario/r/capa-1080.webp',
+      'brand': {'@type': 'Person', 'name': 'Eliza Makray'},
+      'offers': {'@type': 'Offer', 'price': '140.00', 'priceCurrency': 'BRL', 'url': f'{SITE}/calendario',
+                 'shippingDetails': {'@type': 'OfferShippingDetails', 'shippingRate': {'@type': 'MonetaryAmount', 'value': '25.00', 'currency': 'BRL'},
+                                     'shippingDestination': {'@type': 'DefinedRegion', 'addressCountry': 'BR'}}}}
 page = f'''<!DOCTYPE html>
 <html lang="pt-BR">
 <head>

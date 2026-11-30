@@ -106,3 +106,22 @@
 .cal-bar.on{visibility:visible;transition:transform .5s var(--ease),visibility 0s}
 @media(pointer:fine){.cal-shots{scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent;padding-bottom:.8rem}.cal-shots::-webkit-scrollbar{display:block;height:6px}.cal-shots::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:3px}}
 .cal-shots:focus-visible{outline:2px solid var(--terracotta);outline-offset:4px}
+/* price + product info (from her PDF) */
+.cal-price{margin:0;font-size:var(--fs-sm);color:var(--ink-soft);letter-spacing:.02em}
+.cal-price strong{font-family:"Montserrat",sans-serif;font-weight:300;font-size:clamp(1.8rem,1.4rem + 1.4vw,2.6rem);color:var(--ink);margin-right:.3rem;letter-spacing:0}
+.cal-price--light{color:rgba(241,234,223,.85)}.cal-price--light strong{color:#F1EADF}
+.cal-story p + p{margin-top:1rem}
+.cal-step p + p{margin-top:.6rem}
+.cal-info{padding:var(--space-lg) 0;border-top:1px solid var(--line-strong);display:grid;gap:var(--space-sm)}
+@media(min-width:900px){.cal-info{grid-template-columns:.8fr 1.2fr;gap:var(--space-md);align-items:start}}
+.cal-info h2{font-size:clamp(2rem,1.4rem + 2vw,3.2rem);font-weight:200;margin:.8rem 0 1.6rem;line-height:1.05;text-wrap:balance}
+.cal-info dl{margin:0;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.cal-info dl div{padding:1rem 0;border-bottom:1px solid var(--line);display:grid;gap:.25rem}
+.cal-info dl div:nth-child(odd){padding-right:1rem}
+.cal-info dt{font-size:var(--fs-label);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
+.cal-info dd{margin:0;font-family:"Montserrat",sans-serif;font-weight:300;font-size:1.25rem;color:var(--ink)}
+.cal-bar b{display:grid;line-height:1.25}.cal-bar small{font-size:var(--fs-label);opacity:.75;letter-spacing:.04em}
+.cal-badge{font-style:normal;display:inline-block;background:var(--terracotta);color:#F1EADF!important;padding:.4rem .75rem;border-radius:999px;letter-spacing:.12em}
+@media(max-width:959px){.cal-hero .cal-top{order:1}.cal-hero .lede{order:2}.cal-hero .cal-price{order:3}.cal-actions{order:4}.cal-note{order:5}.cal-video{order:6}}
+@media(max-width:480px){.cal-bar b{font-size:var(--fs-label)}.cal-bar b{max-width:9.5rem}}
+.cal-bar .cal-btn{white-space:nowrap}

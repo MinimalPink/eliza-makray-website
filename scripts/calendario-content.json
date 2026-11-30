@@ -88,5 +88,96 @@
    "tagline": "Garanta o seu | Compre de artistas independentes",
    "ends_iso": "2026-12-07T00:00:00-03:00"
   }
+ },
+ "from_pdf": {
+  "_source": "Her document \"ÚLTIMAS EDIÇÕES 29_10.pdf\" (sent 29.10, received 2026-11-30). Text verbatim.",
+  "lede": "O Calendário MUSAS 2027 reúne doze obras de arte feitas em aquarela natural e colagem botânica, celebrando a diversidade feminina e a beleza da natureza brasileira.",
+  "price_line": "R$140 + R$25 de envio para todo o Brasil",
+  "story": [
+   "Cada ilustração parte de pigmentos extraídos e preparados artesanalmente por Eliza em seu ateliê em Florianópolis.",
+   "Um convite para você organizar os dias, acompanhar os ciclos da Lua e viver o tempo com mais presença, beleza e intenção."
+  ],
+  "steps": [
+   {
+    "n": "01",
+    "title": "Matéria",
+    "text": [
+     "Plantas e minerais coletados em territórios brasileiros dão origem, por meio de processos artesanais, a cada um dos tons que compõem a oitava edição do Calendário Musas."
+    ]
+   },
+   {
+    "n": "02",
+    "title": "Pigmento",
+    "text": [
+     "De cada matéria nasce uma tonalidade, que passa a integrar a paleta de cores naturais e a compor um arquivo vivo de pigmentos no ateliê de Eliza Makray."
+    ]
+   },
+   {
+    "n": "03",
+    "title": "Gesto",
+    "text": [
+     "Cada musa nasce do esboço, ganha cor em aquarela e se completa na composição de uma colagem com plantas previamente secas.",
+     "Um fazer lento, cuidadoso e atento aos ritmos e ciclos da natureza."
+    ]
+   },
+   {
+    "n": "04",
+    "title": "Obra",
+    "text": [
+     "Concluídas, as obras são digitalizadas para preservar e compartilhar as cores, texturas e delicadezas das peças originais, que agora acompanham você ao longo de todo o ano."
+    ]
+   },
+   {
+    "n": "05",
+    "title": "Calendário",
+    "text": [
+     "As doze obras ganham forma em uma edição impressa e encadernada, com páginas destacáveis que permitem prolongar a vida das musas e encontrar novos caminhos para cada imagem, para além do calendário."
+    ]
+   }
+  ],
+  "info_title": "Informações do produto",
+  "info": [
+   [
+    "Ano",
+    "2027"
+   ],
+   [
+    "Preço",
+    "R$140"
+   ],
+   [
+    "Formato",
+    "Retangular"
+   ],
+   [
+    "Dimensões",
+    "42cm x 30cm"
+   ],
+   [
+    "Número de páginas",
+    "14"
+   ],
+   [
+    "Tipo de papel",
+    "Offset 240g"
+   ],
+   [
+    "Regiões de envio",
+    "Todo Brasil"
+   ],
+   [
+    "Prazo de entrega",
+    "15 dias"
+   ],
+   [
+    "Tiragem",
+    "300"
+   ]
+  ],
+  "artist": "Eliza Makray é artista multidisciplinar, radicada em Florianópolis, cuja prática une arte, natureza e ancestralidade. Sua criação parte da escuta dos ciclos naturais, da valorização do fazer manual e do uso consciente de materiais como tintas naturais produzidas a partir de plantas, minerais e resíduos orgânicos, além de elementos coletados diretamente da natureza, com os quais cria seus suportes e ferramentas artísticas, compondo uma estética orgânica que celebra o tempo natural, o processo e o vínculo entre corpo e território.",
+  "not_done": [
+   "Página inicial: foto para \"ficar rodando\" (link do Google Drive) - fora desta página",
+   "Calendário: \"Primeira foto: (atalho)\" - o arquivo não veio junto"
+  ]
  }
 }
