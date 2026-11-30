@@ -256,7 +256,7 @@ for gi, g in enumerate(G):
         W, H, _ = IMG[p['full']]
         r = W / H
         items += work_btn(dict(p, cap=full_cap), '', f'(min-width:900px) {r * 66:.0f}vh, {r * 58:.0f}vh')
-        photos_ld.append({'@type': 'Photograph', 'name': p['alt'], 'image': f"{SITE}/{p['full']}", 'description': full_cap,
+        photos_ld.append({'@type': 'Photograph', 'name': title or full_cap, 'caption': p['alt'], 'image': f"{SITE}/{p['full']}", 'description': full_cap,
                           **({'dateCreated': year_of(full_cap)} if year_of(full_cap) else {})})
     sid = f's{gi + 1}'
     head = f'<h2 id="{sid}">{E(title)}</h2>' if title else ''
@@ -265,7 +265,7 @@ for gi, g in enumerate(G):
           f'{head}<p class="strip-cred">{"<br>".join(E(x) for x in rest)}</p></div>'
           f'<div class="strip-ctrl"><button type="button" class="ob-btn" data-strip-prev aria-label="Anterior">{SVG["l"]}</button>'
           f'<button type="button" class="ob-btn" data-strip-next aria-label="Próxima">{SVG["r"]}</button></div></div>'
-          f'<div class="strip" tabindex="0" role="group" aria-label="Fotografias da série{(" " + E(title)) if title else ""}">{items}</div></section>')
+          f'<div class="strip" tabindex="0" role="group" aria-label="Fotografias: {E(title or full_cap)}">{items}</div></section>')
 b += next_block(1)
 page('obras/fotografias.html', 'fotografias', b, [crumbs(cat), {
     '@context': 'https://schema.org', '@type': 'ImageGallery', 'name': 'Fotografias', 'url': f"{SITE}/obras/fotografias",
@@ -282,7 +282,7 @@ for n, v in enumerate(V):
           f'<video controls muted loop playsinline preload="none" poster="/assets/audiovisual/r/{name}-poster.webp" src="/{v["src"]}" '
           f'width="{v["width"]}" height="{v["height"]}" aria-label="{E(v["title"])}, {E(v["year"])}"></video>'
           '<div class="reel-ui" hidden><button type="button" class="ob-btn reel-toggle" aria-label="Reproduzir"></button>'
-          '<button type="button" class="ob-btn reel-sound" aria-pressed="false" aria-label="Ativar som"></button></div><span class="reel-bar" aria-hidden="true"><i></i></span></div>'
+          '<button type="button" class="ob-btn reel-sound" aria-pressed="false" aria-label="Som"></button></div><span class="reel-bar" aria-hidden="true"><i></i></span></div>'
           f'<figcaption><span class="reel-n">{n + 1:02d} / {len(V):02d}</span><h2 id="v{n + 1}">{E(v["title"])}</h2><span class="y">{E(v["year"])}</span>'
           f'<p class="cr">{E(v["credits"])}</p></figcaption></figure>')
 b += '</div>' + next_block(2)

@@ -180,8 +180,10 @@ body.av-page .nav-toggle span{background:#F1EADF}
 .reel-ui{position:absolute;right:14px;bottom:16px;display:flex;gap:.5rem;z-index:2}
 .reel-ui .ob-btn{background:rgba(17,16,13,.55);border-color:rgba(241,234,223,.45);color:#F1EADF;backdrop-filter:blur(8px)}
 .reel-sound{width:auto;padding:0 1rem 0 .8rem;border-radius:24px;grid-auto-flow:column;gap:.5rem;font-size:var(--fs-label);letter-spacing:.14em;text-transform:uppercase}
-.reel-bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(241,234,223,.18);z-index:2}
-.reel-bar i{display:block;height:100%;width:0;background:#F1EADF}
+.reel-bar{position:absolute;left:0;right:0;bottom:0;height:14px;z-index:2;cursor:pointer;display:flex;align-items:flex-end}
+.reel-bar::before{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(241,234,223,.18)}
+.reel-bar i{position:relative;display:block;height:2px;width:0;background:#F1EADF}
+.reel-bar:hover i,.reel-bar:hover::before{height:4px}
 .reel figcaption{width:100%;display:grid;grid-template-columns:auto 1fr;gap:.25rem 1.2rem;align-items:baseline;margin-top:1.1rem}
 .reel.h figcaption{max-width:min(100%,1200px)}
 .reel.v figcaption{max-width:min(100%,calc(min(80svh,780px) * 9 / 16))}
@@ -196,3 +198,4 @@ body.av-page .nav-toggle span{background:#F1EADF}
 .strip:focus-visible{outline:2px solid var(--terracotta);outline-offset:4px}
 .footer-cta{text-wrap:balance}
 @media(max-width:599px){.reel-ui .ob-btn{width:40px;height:40px}.reel-sound{width:auto}.reel-ui{right:10px;bottom:12px}}
+body.av-page :focus-visible,.vw :focus-visible{outline-color:#F1EADF}
