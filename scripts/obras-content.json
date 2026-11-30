@@ -1,0 +1,602 @@
+{
+ "tintas": {
+  "lede": "Pesquisa e produção artesanal de tintas naturais produzidas a partir de pigmentos de terras, raízes, folhas, flores, frutos e algas e colagens com plantas secas e outros elementos naturais.",
+  "series": [
+   {
+    "title": "Série Musas",
+    "text": "Através de aquarelas naturais e colagens com plantas secas, a série é uma ode às mulheres e às suas múltiplas formas de existir. Ao ressignificar o conceito de musa, celebra a pluralidade, a potência e a beleza de suas histórias, corpos, vulnerabilidades e forças, em diálogo com a diversidade da flora brasileira.",
+    "works": [
+     {
+      "group": "musa",
+      "thumb": "assets/obras/obra-06-thumb.webp",
+      "full": "assets/obras/obra-06.webp",
+      "alt": "Musa, 2021 — aquarela natural com pau-ferro, ipê amarelo, barbatimão, café e cebola.",
+      "title": "Musa",
+      "meta": "2021 · pau-ferro, ipê amarelo, barbatimão, café, cebola, e carvão e colagem com plantas secas sobre papel · 21 × 29,7cm"
+     },
+     {
+      "group": "musa",
+      "thumb": "assets/obras/obra-08-thumb.webp",
+      "full": "assets/obras/obra-08.webp",
+      "alt": "Musa, 2021 — aquarela natural com repolho roxo, barbatimão e pau-ferro.",
+      "title": "Musa",
+      "meta": "2021 · repolho roxo, barbatimão, pau-ferro e colagem com plantas secas sobre papel · 21 × 29,7cm"
+     },
+     {
+      "group": "musa",
+      "thumb": "assets/obras/obra-09-thumb.webp",
+      "full": "assets/obras/obra-09.webp",
+      "alt": "Musa, 2021 — aquarela natural com barbatimão, jatobá, cravo, açafrão, espirulina e hibisco.",
+      "title": "Musa",
+      "meta": "2021 · barbatimão, jatobá, pau-ferro, cravo açafrão, espirulina, urucum, repolho e hibisco e colagem com plantas secas sobre papel · 21 × 29,7cm"
+     },
+     {
+      "group": "musa",
+      "thumb": "assets/obras/obra-12-thumb.webp",
+      "full": "assets/obras/obra-12.webp",
+      "alt": "Musa, 2022 — aquarela natural com mate, açafrão, feijão, hibisco e romã.",
+      "title": "Musa",
+      "meta": "2022 · mate, açafrão, feijão, hibisco, barbatimão e romã e colagem com plantas secas sobre papel · 21 × 29,7cm"
+     },
+     {
+      "group": "musa",
+      "thumb": "assets/obras/obra-14-thumb.webp",
+      "full": "assets/obras/obra-14.webp",
+      "alt": "Musa, 2024 — aquarela natural com barbatimão, café, jatobá e espirulina.",
+      "title": "Musa",
+      "meta": "2024 · barbatimão, café, jatobá e espirulina e colagem com plantas secas sobre papel · 21 × 29,7cm"
+     },
+     {
+      "group": "musa",
+      "thumb": "assets/obras/obra-16-thumb.webp",
+      "full": "assets/obras/obra-16.webp",
+      "alt": "Musa, 2024 — aquarela natural com jatobá e cosmos.",
+      "title": "Musa",
+      "meta": "2024 · jatobá e cosmos e colagem com plantas secas sobre papel · 29,7 × 42cm"
+     },
+     {
+      "group": "musa",
+      "thumb": "assets/obras/obra-17-thumb.webp",
+      "full": "assets/obras/obra-17.webp",
+      "alt": "Musa, 2025 — aquarela natural com barbatimão, clitória, cacau e mate.",
+      "title": "Musa",
+      "meta": "2025 · barbatimão, clitória, cacau, mate e espirulina e colagem com plantas secas sobre papel · 29,7 × 42cm"
+     },
+     {
+      "group": "musa",
+      "thumb": "assets/obras/obra-19-thumb.webp",
+      "full": "assets/obras/obra-19.webp",
+      "alt": "Musa, 2025 — aquarela natural com café, barbatimão, clitória e cacau.",
+      "title": "Musa",
+      "meta": "2025 · café, barbatimão, clitória e cacau e colagem com plantas secas sobre papel · 29,7 × 42cm"
+     },
+     {
+      "group": "musa",
+      "thumb": "assets/obras/obra-21-thumb.webp",
+      "full": "assets/obras/obra-21.webp",
+      "alt": "Musa, 2025 — aquarela natural com pinhão, carvão, abacate, açaí e índigo.",
+      "title": "Musa",
+      "meta": "2025 · pinhão, carvão, abacate, açaí, urucum, índigo e cebola e colagem com plantas secas sobre papel · 29,7 × 42cm"
+     }
+    ]
+   },
+   {
+    "title": "Série Terra Fértil",
+    "text": "Série autobiográfica em que Eliza Makray constrói uma cartografia poética de sua trajetória, utilizando materiais orgânicos como portadores de memória e de vínculo com os territórios de onde emergem. As obras convertem vivências pessoais em imagens que dialogam com temas universais como identidade, territorialidade, transformação e os ciclos da vida.",
+    "works": [
+     {
+      "group": "obras",
+      "thumb": "assets/obras/obra-01-thumb.webp",
+      "full": "assets/obras/obra-01.webp",
+      "alt": "Fogo Fátuo, 2025 — figura em posição fetal sobre terra e folhas secas, fundo em pigmento azul mineral.",
+      "title": "Fogo Fátuo",
+      "meta": "2025 · Terra da Costa de Cima, argila medicinal, espirulina azul, sangue, hidróxido de ferro, carvão e plantas secas sobre tela · 120 × 70cm"
+     },
+     {
+      "group": "obras",
+      "thumb": "assets/obras/obra-02-thumb.webp",
+      "full": "assets/obras/obra-02.webp",
+      "alt": "A Coroação, 2025 — pintura em terra e urucum sobre tela.",
+      "title": "A Coroação",
+      "meta": "2025 · Terra de Paulo Lopes e da Costa de Cima, argila medicinal, urucum, plantas secas e carvão sobre tela · 120 × 90cm"
+     },
+     {
+      "group": "obras",
+      "thumb": "assets/obras/obra-03-thumb.webp",
+      "full": "assets/obras/obra-03.webp",
+      "alt": "Mãe Terra, 2025 — pintura com tintura de placenta e flores secas sobre tela.",
+      "title": "Mãe Terra",
+      "meta": "2025 · Terra de Paulo Lopes, do Campeche e da Costa de Cima, argila medicinal, tintura de placenta, hidróxido de ferro, urucum, cascas de pinheiro, flores secas e carvão sobre tela · 100 × 40cm"
+     },
+     {
+      "group": "obras",
+      "thumb": "assets/obras/obra-04-thumb.webp",
+      "full": "assets/obras/obra-04.webp",
+      "alt": "Sinantropia, 2025 — pintura em terra do Morro do Lampião e carvão sobre tela.",
+      "title": "Sinantropia",
+      "meta": "2025 · Terra do Morro do Lampião, argila medicinal e carvão sobre tela · 115 × 80cm"
+     },
+     {
+      "group": "obras",
+      "thumb": "assets/obras/obra-05-thumb.webp",
+      "full": "assets/obras/obra-05.webp",
+      "alt": "Fototropia, 2024 — pintura em terra, argila medicinal e cúrcuma sobre tela.",
+      "title": "Fototropia",
+      "meta": "2024 · Terra do Morro do Lampião, argila medicinal, carvão e cúrcuma sobre tela · 92 × 61cm"
+     }
+    ]
+   }
+  ],
+  "expo": {
+   "caption": "Vista da exposição Terra Fértil, Galeria Lama, Florianópolis, 2025",
+   "images": [
+    {
+     "group": "terra-fertil-expo",
+     "thumb": "assets/obras/terra-fertil-expo-01-thumb.webp",
+     "full": "assets/obras/terra-fertil-expo-01.webp",
+     "alt": "Vista da exposição Terra Fértil, Galeria Lama, Florianópolis, 2025.",
+     "title": null,
+     "meta": null
+    },
+    {
+     "group": "terra-fertil-expo",
+     "thumb": "assets/obras/terra-fertil-expo-02-thumb.webp",
+     "full": "assets/obras/terra-fertil-expo-02.webp",
+     "alt": "Vista da exposição Terra Fértil, Galeria Lama, Florianópolis, 2025.",
+     "title": null,
+     "meta": null
+    }
+   ]
+  }
+ },
+ "fotografias": {
+  "lede": "Estudos sobre corpo, performance e paisagem.",
+  "groups": [
+   {
+    "lines": [
+     "2025",
+     "Performer: Eliza Makray",
+     "Fotografia e direção: Letícia Ichnaz"
+    ],
+    "first_line_is_title": true,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-01-thumb.webp",
+      "full": "assets/fotografias/foto-01.webp",
+      "alt": "2025 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-02-thumb.webp",
+      "full": "assets/fotografias/foto-02.webp",
+      "alt": "2025 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-03-thumb.webp",
+      "full": "assets/fotografias/foto-03.webp",
+      "alt": "2025 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-04-thumb.webp",
+      "full": "assets/fotografias/foto-04.webp",
+      "alt": "2025 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "2024",
+     "Performer: Eliza Makray",
+     "Fotografia, direção e montagem: Letícia Ichnaz"
+    ],
+    "first_line_is_title": true,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-05-thumb.webp",
+      "full": "assets/fotografias/foto-05.webp",
+      "alt": "2024 — performer Eliza Makray, fotografia, direção e montagem de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-06-thumb.webp",
+      "full": "assets/fotografias/foto-06.webp",
+      "alt": "2024 — performer Eliza Makray, fotografia, direção e montagem de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Ossos, 2024",
+     "Performer: Eliza Makray",
+     "Fotógrafia e direção: Letícia Ichnaz"
+    ],
+    "first_line_is_title": true,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-08-thumb.webp",
+      "full": "assets/fotografias/foto-08.webp",
+      "alt": "Ossos, 2024 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-07-thumb.webp",
+      "full": "assets/fotografias/foto-07.webp",
+      "alt": "Ossos, 2024 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Estudo sobre Butô, 2024",
+     "Performer: Eliza Makray",
+     "Fotógrafia e direção: Letícia Ichnaz"
+    ],
+    "first_line_is_title": true,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-09-thumb.webp",
+      "full": "assets/fotografias/foto-09.webp",
+      "alt": "Estudo sobre Butô, 2024 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-10-thumb.webp",
+      "full": "assets/fotografias/foto-10.webp",
+      "alt": "Estudo sobre Butô, 2024 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-11-thumb.webp",
+      "full": "assets/fotografias/foto-11.webp",
+      "alt": "Estudo sobre Butô, 2024 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Performer: Eliza Makray",
+     "Fotógrafia e direção: Letícia Ichnaz"
+    ],
+    "first_line_is_title": false,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-15-thumb.webp",
+      "full": "assets/fotografias/foto-15.webp",
+      "alt": "Estudo sobre Butô, 2024 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-12-thumb.webp",
+      "full": "assets/fotografias/foto-12.webp",
+      "alt": "Estudo sobre Butô, 2024 — performer Eliza Makray, fotografia e direção de Letícia Ichnaz.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Estudo com pigmentos naturais, 2019",
+     "Performers: Eliza Makray e Cibele Sperb",
+     "Produção de arte: Eliza Makray",
+     "Fotógrafa: Cristina Souza"
+    ],
+    "first_line_is_title": true,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-16-thumb.webp",
+      "full": "assets/fotografias/foto-16.webp",
+      "alt": "Estudo com pigmentos naturais, 2019 — performers Eliza Makray e Cibele Sperb, fotografia de Cristina Souza.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-20-thumb.webp",
+      "full": "assets/fotografias/foto-20.webp",
+      "alt": "Estudo com pigmentos naturais, 2019 — performers Eliza Makray e Cibele Sperb, fotografia de Cristina Souza.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-17-thumb.webp",
+      "full": "assets/fotografias/foto-17.webp",
+      "alt": "Estudo com pigmentos naturais, 2019 — performers Eliza Makray e Cibele Sperb, fotografia de Cristina Souza.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Esquizomulher, 2017",
+     "Performer: Morena Cardoso",
+     "Produção de arte: Eliza Makray",
+     "Fotografia: Salinê Saunders"
+    ],
+    "first_line_is_title": true,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-22-thumb.webp",
+      "full": "assets/fotografias/foto-22.webp",
+      "alt": "Esquizomulher, 2017 — performer Morena Cardoso, produção de arte de Eliza Makray, fotografia de Salinê Saunders.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-23-thumb.webp",
+      "full": "assets/fotografias/foto-23.webp",
+      "alt": "Esquizomulher, 2017 — performer Morena Cardoso, produção de arte de Eliza Makray, fotografia de Salinê Saunders.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-21-thumb.webp",
+      "full": "assets/fotografias/foto-21.webp",
+      "alt": "Esquizomulher, 2017 — performer Morena Cardoso, produção de arte de Eliza Makray, fotografia de Salinê Saunders.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Estudo com pigmentos naturais, 2015",
+     "Eliza Makray para coletiva Três Graças"
+    ],
+    "first_line_is_title": true,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-18-thumb.webp",
+      "full": "assets/fotografias/foto-18.webp",
+      "alt": "Estudo com pigmentos naturais, 2015 — Eliza Makray para coletiva Três Graças.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-19-thumb.webp",
+      "full": "assets/fotografias/foto-19.webp",
+      "alt": "Estudo com pigmentos naturais, 2015 — Eliza Makray para coletiva Três Graças.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-24-thumb.webp",
+      "full": "assets/fotografias/foto-24.webp",
+      "alt": "Estudo com pigmentos naturais, 2015 — Eliza Makray para coletiva Três Graças.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-25-thumb.webp",
+      "full": "assets/fotografias/foto-25.webp",
+      "alt": "Estudo com pigmentos naturais, 2015 — Eliza Makray para coletiva Três Graças.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Estudo com pigmentos naturais, 2015",
+     "Eliza Makray para coletiva Três Graças"
+    ],
+    "first_line_is_title": true,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-26-thumb.webp",
+      "full": "assets/fotografias/foto-26.webp",
+      "alt": "Estudo com pigmentos naturais, 2015 — Eliza Makray para coletiva Três Graças.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-27-thumb.webp",
+      "full": "assets/fotografias/foto-27.webp",
+      "alt": "Estudo com pigmentos naturais, 2015 — Eliza Makray para coletiva Três Graças.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-28-thumb.webp",
+      "full": "assets/fotografias/foto-28.webp",
+      "alt": "Estudo com pigmentos naturais, 2015 — Eliza Makray para coletiva Três Graças.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Estudo com pigmentos naturais, 2015",
+     "Eliza Makray para coletiva Três Graças"
+    ],
+    "first_line_is_title": true,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-29-thumb.webp",
+      "full": "assets/fotografias/foto-29.webp",
+      "alt": "Estudo com pigmentos naturais, 2015 — Eliza Makray para coletiva Três Graças.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-30-thumb.webp",
+      "full": "assets/fotografias/foto-30.webp",
+      "alt": "Estudo com pigmentos naturais, 2015 — Eliza Makray para coletiva Três Graças.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Kufiya, 2026 · performer Nour Boukhari · fotografia de Eliza Makray"
+    ],
+    "first_line_is_title": false,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-35-thumb.webp",
+      "full": "assets/fotografias/foto-35.webp",
+      "alt": "Kufiya, 2026 — performer Nour Boukhari, fotografia de Eliza Makray.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-31-thumb.webp",
+      "full": "assets/fotografias/foto-31.webp",
+      "alt": "Kufiya, 2026 — performer Nour Boukhari, fotografia de Eliza Makray.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-32-thumb.webp",
+      "full": "assets/fotografias/foto-32.webp",
+      "alt": "Kufiya, 2026 — performer Nour Boukhari, fotografia de Eliza Makray.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Encantadas, 2026 · fotografia de Eliza Makray"
+    ],
+    "first_line_is_title": false,
+    "photos": [
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-33-thumb.webp",
+      "full": "assets/fotografias/foto-33.webp",
+      "alt": "Encantadas, 2026 — fotografia de Eliza Makray.",
+      "title": null,
+      "meta": null
+     },
+     {
+      "group": "foto",
+      "thumb": "assets/fotografias/foto-34-thumb.webp",
+      "full": "assets/fotografias/foto-34.webp",
+      "alt": "Encantadas, 2026 — fotografia de Eliza Makray.",
+      "title": null,
+      "meta": null
+     }
+    ]
+   }
+  ]
+ },
+ "audiovisual": {
+  "videos": [
+   {
+    "poster": "assets/audiovisual/raven-poster.webp",
+    "width": 1400,
+    "height": 790,
+    "src": "assets/audiovisual/raven.mp4",
+    "title": "Raven",
+    "year": "2024",
+    "credits": "Performance: Eliza Makray e Barbara Berkenbrock · Audiovisual: Yasmin Pessoa"
+   },
+   {
+    "poster": "assets/audiovisual/machu-choquequiro-poster.webp",
+    "width": 787,
+    "height": 1400,
+    "src": "assets/audiovisual/machu-choquequiro.mp4",
+    "title": "Machu Choquequiro",
+    "year": "Peru, 2024",
+    "credits": "Performance e produção: Eliza Makray"
+   },
+   {
+    "poster": "assets/audiovisual/evocando-o-encanto-poster.webp",
+    "width": 787,
+    "height": 1400,
+    "src": "assets/audiovisual/evocando-o-encanto.mp4",
+    "title": "Evocando o Encanto",
+    "year": "2024",
+    "credits": "Performance: Eliza Makray e Oriana"
+   },
+   {
+    "poster": "assets/audiovisual/sementes-poster.webp",
+    "width": 787,
+    "height": 1400,
+    "src": "assets/audiovisual/sementes.mp4",
+    "title": "Sementes",
+    "year": "2024",
+    "credits": "Performance: Yara e Celeste · Audiovisual: Eliza Makray"
+   },
+   {
+    "poster": "assets/audiovisual/optcha-poster.webp",
+    "width": 1400,
+    "height": 787,
+    "src": "assets/audiovisual/optcha.mp4",
+    "title": "Optchá!",
+    "year": "2023",
+    "credits": "Performance, produção e direção de arte: Eliza Makray e Yasmin Pessoa · Edição: Yasmin Pessoa · Captação: Abdel Cuauhtli"
+   },
+   {
+    "poster": "assets/audiovisual/salut-poster.webp",
+    "width": 1400,
+    "height": 792,
+    "src": "assets/audiovisual/salut.mp4",
+    "title": "Salut",
+    "year": "2023",
+    "credits": "Performance: Eliza Makray · Audiovisual: Yasmin Pessoa"
+   },
+   {
+    "poster": "assets/audiovisual/cerne-poster.webp",
+    "width": 1400,
+    "height": 787,
+    "src": "assets/audiovisual/cerne.mp4",
+    "title": "Cerne",
+    "year": "2023",
+    "credits": "Performance: Eliza Makray · Audiovisual: Yasmin Pessoa"
+   }
+  ]
+ }
+}
