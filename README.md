@@ -43,7 +43,8 @@ Por que sem framework: o site é 7 páginas de conteúdo majoritariamente estát
 .
 ├── index.html            Homepage — hero, índice vivo, manifesto (teaser), 4 projetos
 │                          (teaser), trajetória, oficinas (teaser), transição calendário, rodapé
-├── obras.html             Acervo: Tintas Naturais (21 obras) + Fotografias (30, Terra Fértil)
+├── obras.html             Hub do acervo (gerado por scripts/build_obras.py)
+├── obras/                 Tintas Naturais, Fotografias, Audiovisual (gerados)
 │                          + Audiovisual (9 vídeos/peças)
 ├── projetos.html          4 capítulos: Musas em Retratos, Ervas Daninhas, Alma Botânica,
 │                          Ciranda das Ervas
@@ -122,11 +123,16 @@ Hero cinematográfico (foto de Terra Fértil, recorte controlado por `object-pos
 
 > A trajetória já passou por duas versões: uma faixa horizontal com scroll (abandonada — escondia conteúdo e misturava cards com/sem foto de forma inconsistente) e a versão atual, uma lista estática vertical sem necessidade de interação, com números de ano grandes em serifada. Se pedir mudanças nessa seção no futuro, prefira manter tudo visível sem exigir scroll horizontal ou clique.
 
-### `obras.html`
-Acervo completo, organizado em 3 blocos:
-- **Tintas Naturais** — 5 pinturas de grande formato + a série Musa completa (16 aquarelas), cada uma com título, ano, materiais exatos e dimensões (extraídos diretamente do PDF fornecido pela artista)
-- **Fotografias** — as 30 imagens da Terra Fértil, agrupadas por série/crédito real (fotógrafa, ano)
-- **Audiovisual** — 9 peças em vídeo com pôster + player nativo, cada uma com performer/captação/edição creditados. "Carmen" não tem vídeo confirmado (nenhum arquivo correspondia com segurança) e aparece como card só de texto — não invente uma prévia para ela sem confirmar a fonte.
+### `obras.html` + `obras/` (gerados)
+`/obras` é o hub (três painéis); cada linguagem tem página própria: `/obras/tintas-naturais` (capítulos por série + visualizador), `/obras/fotografias` (uma faixa deslizante por série, com créditos), `/obras/audiovisual` (feed escuro: o vídeo visível toca sem som; do segundo em diante toca com som, a menos que a pessoa desligue). Links antigos `obras.html#fotografias` etc. são redirecionados por um script no `<head>` do hub.
+
+**Não edite esses HTML à mão.** O conteúdo (títulos, anos, materiais, medidas, créditos, textos) fica em `scripts/obras-content.json`, extraído literalmente do antigo `obras.html` (o original está no histórico do git). Para mudar algo: edite o JSON e rode
+```
+python3 scripts/build_obras_images.py   # tamanhos AVIF/WebP em assets/*/r/ (só cria o que falta)
+python3 scripts/build_obras_og.py       # imagens de compartilhamento 1200x630
+python3 scripts/build_obras.py          # gera as 4 páginas (cabeçalho/rodapé copiados de sobre.html)
+```
+Estilos e scripts próprios: `obras.css` e `obras.js` (sem dependências). Pôsteres dos vídeos em alta (`assets/audiovisual/r/*-poster.*`) são o mesmo quadro dos pôsteres antigos, tirado do próprio vídeo.
 
 ### `projetos.html`
 4 capítulos, cada um com composição visual distinta (não é o mesmo componente de card repetido 4×):
