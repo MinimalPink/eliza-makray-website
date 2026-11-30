@@ -1,0 +1,92 @@
+{
+ "h1_html": "DOZE MESES.<br>UM CICLO DE ARTE,<br><em style=\"color:var(--terracotta);font-style:italic\">NATUREZA E PRESENÇA.</em>",
+ "lede": "O Calendário Musas transforma o universo botânico e feminino de Eliza Makray em um objeto que acompanha a vida cotidiana — doze meses ilustrados com aquarelas naturais feitas de plantas, minerais e memória.",
+ "meta_description_old": "Calendário Musas: doze meses do universo botânico de Eliza Makray, um ciclo de arte, natureza e presença. Peça colecionável em edição limitada.",
+ "og_description": "Doze meses de arte, natureza e presença. Um objeto colecionável do universo de Eliza Makray.",
+ "product_description": "Calendário anual com aquarelas naturais e fotografias de Eliza Makray, celebrando o universo botânico e feminino da artista.",
+ "story": {
+  "eyebrow": "A história por trás da obra",
+  "title": "Um calendário nascido da terra",
+  "text": "Cada ilustração parte de pigmentos extraídos à mão — pau-ferro, urucum, barbatimão, cúrcuma, espirulina — colhidos e preparados por Eliza em seu ateliê em Florianópolis. O calendário reúne essa pesquisa botânica em uma peça funcional, para viver junto de você o ano inteiro."
+ },
+ "steps": {
+  "eyebrow": "Do material à página",
+  "title": "Matéria, pigmento, gesto, obra, calendário",
+  "items": [
+   {
+    "n": "01",
+    "title": "Matéria",
+    "text": "Terra, plantas e minerais coletados em territórios de Santa Catarina — a matéria-prima de toda a paleta de Eliza."
+   },
+   {
+    "n": "02",
+    "title": "Pigmento",
+    "text": "Cada frasco guarda uma cor extraída de plantas, terras e resíduos orgânicos — o arquivo vivo do ateliê."
+   },
+   {
+    "n": "03",
+    "title": "Gesto",
+    "text": "A mão de Eliza aplica o pigmento sobre o papel — um gesto lento, repetido, atento aos ciclos naturais."
+   },
+   {
+    "n": "04",
+    "title": "Obra",
+    "text": "A aquarela natural finalizada — parte da série Musa, o coração visual do calendário."
+   },
+   {
+    "n": "05",
+    "title": "Calendário",
+    "text": "Doze obras, doze meses — impressas e encadernadas para acompanhar o seu ano."
+   }
+  ],
+  "images": [
+   {
+    "src": "assets/calendario/materia-01.webp",
+    "width": 1300,
+    "height": 867,
+    "alt": "Eliza Makray colhendo cúrcuma na terra, matéria-prima das aquarelas naturais."
+   },
+   {
+    "src": "assets/calendario/pigmento-01.webp",
+    "width": 1300,
+    "height": 867,
+    "alt": "Eliza Makray observando frascos de pigmentos naturais em prateleira de seu ateliê."
+   },
+   {
+    "src": "assets/calendario/gesto-01.webp",
+    "width": 867,
+    "height": 1300,
+    "alt": "Eliza Makray pintando com aquarela natural em seu ateliê, mãos manchadas de pigmento."
+   },
+   {
+    "src": "assets/obras/obra-19.webp",
+    "width": 1100,
+    "height": 768,
+    "alt": "Musa, 2025 — aquarela natural finalizada, parte do universo ilustrado do Calendário Musas."
+   }
+  ]
+ },
+ "artist": {
+  "eyebrow": "A artista",
+  "name": "Eliza Makray",
+  "text": [
+   "Artista multidisciplinar brasileira baseada em Florianópolis, reconhecida por sua pesquisa em pigmentos naturais e por exposições individuais como <strong>Terra Fértil</strong> e <strong>Musas em Retratos: 8 inspirações em Florianópolis</strong>, ambas na Galeria Lama (2025), além de participações em festivais e coletivas em Santa Catarina desde 2020.",
+   "O Calendário Musas é uma extensão direta dessa pesquisa — cada ilustração nasce do mesmo processo manual e botânico que sustenta toda a sua obra."
+  ]
+ },
+ "closing_title": "LEVE O UNIVERSO<br>DE MUSAS PARA<br>PERTO DE VOCÊ.",
+ "from_videos": {
+  "_source": "On-screen text in her videos: Calendário Musas.mp4 (intro, 2026-11-30) and calendario musas_2027_prevenda.mp4",
+  "year": "2027",
+  "edition": "oitava edição do calendário Musas",
+  "works": "doze obras criadas especialmente para essa edição",
+  "technique": "aquarelas naturais e colagem com as plantas secas, em um processo cuidadosamente artesanal",
+  "presale": {
+   "from": "27.11",
+   "to": "06.12",
+   "discount": "7% OFF na pré-venda online",
+   "tagline": "Garanta o seu | Compre de artistas independentes",
+   "ends_iso": "2026-12-07T00:00:00-03:00"
+  }
+ }
+}
