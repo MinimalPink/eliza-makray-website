@@ -134,6 +134,10 @@ python3 scripts/build_obras.py          # gera as 4 páginas (cabeçalho/rodapé
 ```
 Estilos e scripts próprios: `obras.css` e `obras.js` (sem dependências). Pôsteres dos vídeos em alta (`assets/audiovisual/r/*-poster.*`) são o mesmo quadro dos pôsteres antigos, tirado do próprio vídeo.
 
+
+### `calendario.html` (gerado)
+Página do Calendário Musas 2027, versão pré-venda (27.11 a 06.12, 7% OFF, botões para o WhatsApp da Eliza). Gerada por `python3 scripts/build_calendario.py` a partir de `scripts/calendario-content.json` (texto antigo da página, literal, mais os fatos que aparecem nos vídeos dela). Para trocar o WhatsApp por um checkout, mude `BUY_URL`, `BUY_LABEL` e `BUY_IS_WHATSAPP` no topo do script e rode de novo. As linhas da pré-venda somem sozinhas a partir de 07.12 (`data-presale`). Vídeos em `assets/calendario/video/`, quadros dos vídeos em `assets/calendario/r/`.
+
 ### `projetos.html`
 4 capítulos, cada um com composição visual distinta (não é o mesmo componente de card repetido 4×):
 1. **Musas em Retratos** — colagem assimétrica de fotos + vídeo de registro da exposição
