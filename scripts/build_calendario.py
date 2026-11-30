@@ -18,6 +18,10 @@ WA_TEXT = 'Olá, Eliza! Vim pelo site e quero garantir meu Calendário Musas 202
 BUY_URL = f'https://wa.me/{WA_NUMBER}?text=' + urllib.parse.quote(WA_TEXT)
 BUY_LABEL = 'Garantir o meu na pré-venda'
 BUY_IS_WHATSAPP = True
+# after the pre-sale (from 07.12) the page switches the buttons to this, by itself
+AFTER_LABEL = 'Garantir o meu'
+AFTER_TEXT = 'Olá, Eliza! Vim pelo site e quero garantir meu Calendário Musas 2027.'
+AFTER_URL = f'https://wa.me/{WA_NUMBER}?text=' + urllib.parse.quote(AFTER_TEXT)
 PRESALE_LINE = f'Pré-venda {P["from"]} a {P["to"]} · 7% OFF'
 PRESALE_NOTE = f'7% OFF na pré-venda online, de {P["from"]} a {P["to"]}. Fale com a Eliza pelo WhatsApp e garanta o seu.'
 PLAY = 'Assistir ao vídeo'
@@ -51,13 +55,14 @@ def pic(name, alt, sizes, loading='lazy', priority=False):
 def cta(label, light=False):
     track = 'whatsapp_click' if BUY_IS_WHATSAPP else 'calendar_checkout_click'
     icon = WAICON if BUY_IS_WHATSAPP else ''
-    return (f'<a class="cal-btn{" cal-btn--light" if light else ""}" href="{E(BUY_URL)}" target="_blank" rel="noopener" data-track="{track}" data-label="calendario_prevenda_{label}">'
+    after = f' data-after-label="{E(AFTER_LABEL)}" data-after-href="{E(AFTER_URL)}"' if BUY_IS_WHATSAPP else ''
+    return (f'<a class="cal-btn{" cal-btn--light" if light else ""}" href="{E(BUY_URL)}" target="_blank" rel="noopener" data-track="{track}" data-label="calendario_prevenda_{label}"{after}>'
             f'{icon}<span>{BUY_LABEL}</span></a>')
 
 H1 = C['h1_html'].replace('<br>UM CICLO', ' UM&nbsp;CICLO', 1).replace('E PRESENÇA', 'E&nbsp;PRESENÇA').replace(' style="color:var(--terracotta);font-style:italic"', '')
 facts = [('8ª', 'A oitava edição do calendário Musas'),
-         ('12', 'Doze obras criadas especialmente para esta edição'),
-         ('À mão', 'Aquarelas naturais e colagem com plantas secas, em um processo cuidadosamente artesanal')]
+         ('12', 'Doze obras criadas especialmente para essa edição'),
+         ('À mão', 'Aquarelas naturais e colagem com as plantas secas, em um processo cuidadosamente artesanal de feitio')]  # her words, from the video
 S = C['story']; ST = C['steps']; A = C['artist']
 step_imgs = [(i['src'], i['width'], i['height'], i['alt']) for i in ST['images']] + [(f'{R[1:]}/capa-540.webp', 540, 960, 'Capa do Calendário Musas 2027.')]
 
@@ -108,7 +113,7 @@ body += f'''
 </section>
 <section class="cal-final" aria-labelledby="fin-h"><div class="cal-wrap cal-final-in">
   <div style="display:grid;gap:1.4rem;justify-items:start"><span class="cal-eb" style="color:rgba(241,234,223,.75)" data-presale>{PRESALE_LINE}</span><h2 id="fin-h">{closing}</h2>{cta('final', light=True)}<p class="cal-note" data-presale>{PRESALE_NOTE}</p><p class="cal-note">Compre de artistas independentes.</p></div>
-  <div class="cal-final-media"><video muted loop playsinline preload="none" data-src="/assets/calendario/video/calendario-musas-2027-prevenda.mp4" poster="{R}/prevenda-poster.webp" width="1080" height="1350" aria-label="Calendário Musas 2027: pré-lançamento começou, {P['from']} a {P['to']}, 7% OFF na pré-venda online"></video></div>
+  <div class="cal-final-media" data-presale><video muted loop playsinline preload="none" data-src="/assets/calendario/video/calendario-musas-2027-prevenda.mp4" poster="{R}/prevenda-poster.webp" width="1080" height="1350" aria-label="Calendário Musas 2027: pré-lançamento começou, {P['from']} a {P['to']}, 7% OFF na pré-venda online"></video></div>
 </div></section>
 <div class="cal-bar"><b>Calendário Musas 2027</b>{cta('barra')}</div>
 '''

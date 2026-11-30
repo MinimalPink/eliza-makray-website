@@ -99,3 +99,10 @@
 .cal-bar .cal-btn{padding:.8rem 1.1rem;font-size:var(--fs-label);box-shadow:none}
 @media(min-width:960px){.cal-bar{display:none}}
 [data-presale][hidden]{display:none!important}
+/* review fixes */
+.cal-play:focus-visible{outline:2px solid #F1EADF;outline-offset:-8px}
+.cal-final :focus-visible{outline-color:#F1EADF}
+.cal-bar{visibility:hidden;transition:transform .5s var(--ease),visibility 0s .5s}
+.cal-bar.on{visibility:visible;transition:transform .5s var(--ease),visibility 0s}
+@media(pointer:fine){.cal-shots{scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent;padding-bottom:.8rem}.cal-shots::-webkit-scrollbar{display:block;height:6px}.cal-shots::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:3px}}
+.cal-shots:focus-visible{outline:2px solid var(--terracotta);outline-offset:4px}
