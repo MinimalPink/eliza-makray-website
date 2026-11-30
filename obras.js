@@ -226,6 +226,23 @@
       if (p && p.then) p.then(function () { if (!v.muted) sound = true; });
       reels.forEach(function (o) { if (o !== r && !V(o).paused) V(o).pause(); });
     };
+    /* iPhone Safari only lets a video play with sound if that video element was started inside a tap.
+       So the tap on "Som" also starts and immediately pauses every other video, unlocking sound for them. */
+    var unlock = function (except) {
+      reels.forEach(function (o) {
+        var ov = V(o);
+        if (o === except || ov.dataset.unlocked) return;
+        ov.dataset.unlocked = "1";
+        if (o.dataset.inview === "1") return;
+        try { var pr = ov.play(); if (pr && pr.catch) pr.catch(function () {}); ov.pause(); } catch (e) {} /* play+pause in the tap: no sound, element unlocked */
+      });
+    };
+    /* Sound wanted but the browser refused it: the next tap anywhere turns it on for the video in view. */
+    document.addEventListener("click", function (e) {
+      if (!sound || e.target.closest(".reel-ui")) return;
+      reels.forEach(function (o) { var ov = V(o); if (o.dataset.inview === "1" && ov.muted && !ov.paused) { ov.muted = false; } });
+      unlock(null);
+    }, true);
     reels.forEach(function (r) {
       var v = V(r);
       v.removeAttribute("controls"); r.querySelector(".reel-ui").hidden = false;
@@ -235,6 +252,7 @@
       r.querySelector(".reel-sound").onclick = function () {
         var t = v.currentTime;
         sound = v.muted; userOff = !sound; reels.forEach(function (o) { V(o).muted = !sound || o !== r; });
+        if (sound) unlock(r);
         if (v.paused) play(r);
         if (t > .5 && v.currentTime < t - .5) v.currentTime = t; /* never jump back to the start */
       };
