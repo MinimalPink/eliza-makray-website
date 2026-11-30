@@ -113,7 +113,7 @@ body += ('<section class="cal-wrap cal-info" aria-labelledby="info-h"><div><span
 closing = C['closing_title'].replace('<br>', ' ')
 body += f'''
 <section class="cal-wrap cal-artist" aria-labelledby="art-h">
-  <figure><img src="/assets/portraits/artist-portrait-01.webp" width="1700" height="1133" alt="Retrato de Eliza Makray em seu ateliê." loading="lazy" decoding="async"></figure>
+  <figure><img src="/assets/portraits/artist-portrait-01.webp" width="1100" height="1650" alt="Retrato de Eliza Makray segurando flores." loading="lazy" decoding="async"></figure>
   <div><span class="cal-eb">{A['eyebrow']}</span><h2 id="art-h">{A['name']}</h2><p>{D['artist']}</p><a class="cal-link" href="/sobre">Conhecer a trajetória completa {ARROW}</a></div>
 </section>
 <section class="cal-final" aria-labelledby="fin-h"><div class="cal-wrap cal-final-in">
