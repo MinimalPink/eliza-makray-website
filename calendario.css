@@ -125,3 +125,14 @@
 @media(max-width:959px){.cal-hero .cal-top{order:1}.cal-hero .lede{order:2}.cal-hero .cal-price{order:3}.cal-actions{order:4}.cal-note{order:5}.cal-video{order:6}}
 @media(max-width:480px){.cal-bar b{font-size:var(--fs-label)}.cal-bar b{max-width:9.5rem}}
 .cal-bar .cal-btn{white-space:nowrap}
+/* phone: keep the buy button and the video link on the first screen (same order as before, tighter) */
+@media(max-width:959px){
+  .cal-hero{gap:.9rem;padding-top:1.2rem}
+  .cal-hero h1{font-size:clamp(1.8rem,1.1rem + 3.2vw,2.5rem);margin-top:.6rem}
+  .cal-hero .lede{font-size:1.05rem;line-height:1.5}
+  .cal-price strong{font-size:1.7rem}
+  .cal-actions{gap:.7rem 1.2rem}
+  .cal-actions .cal-btn{padding:.95rem 1.3rem}
+  .cal-badge{padding:.3rem .65rem}
+  .cal-eb{gap:.5rem}
+}
