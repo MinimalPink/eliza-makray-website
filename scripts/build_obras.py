@@ -85,10 +85,12 @@ CATS = [
 ]
 RAVEN = C['audiovisual']['videos'][0]
 
-def cover(cat, sizes, **kw):
+OPTCHA = next(v for v in C['audiovisual']['videos'] if v['src'].endswith('optcha.mp4'))  # same still the home page uses for Audiovisual
+
+def cover(cat, sizes, video=None, **kw):
     if cat['cover']:
         return picture(cat['cover'], kw.pop('alt', cat['cover_alt']), sizes, **kw)
-    return poster_pic(RAVEN, sizes, alt=kw.get('alt', ''), loading=kw.get('loading', 'lazy'), style=kw.get('style', ''))
+    return poster_pic(video or RAVEN, sizes, alt=kw.get('alt', ''), loading=kw.get('loading', 'lazy'), style=kw.get('style', ''))
 
 # Share texts (titles/descriptions). Hub keeps the existing approved ones.
 META = {
@@ -169,9 +171,14 @@ def g_hero(cat, with_cover=True):
 
 def next_block(k):
     prev, nxt = CATS[(k - 1) % 3], CATS[(k + 1) % 3]
-    return (f'<nav class="ob-wrap next-cat" aria-label="Outras categorias"><a class="ob-label next-cat-prev" href="/obras/{prev["slug"]}">Anterior: {prev["name"]}</a>'
-            f'<a class="next-panel" href="/obras/{nxt["slug"]}">' + cover(nxt, '100vw', alt='') +
-            f'<div><span>Próxima · {E(nxt["eyebrow"])}</span><strong>{nxt["name"]}</strong></div></a></nav>')
+    def card(c, kind, label, sizes):
+        return (f'<a class="nc nc--{kind}" href="/obras/{c["slug"]}">' + cover(c, sizes, video=OPTCHA, alt='') +
+                f'<span class="nc-in"><span class="nc-l">{label} · {E(c["eyebrow"])}</span><strong>{c["name"]}</strong>'
+                f'<span class="nc-cta">Ver acervo {SVG["arrow"]}</span></span></a>')
+    return ('<nav class="ob-wrap next-cat" aria-label="Outras categorias"><div class="nc-grid">'
+            + card(nxt, 'next', 'Próxima', '(min-width:900px) 64vw, 100vw')
+            + card(prev, 'prev', 'Anterior', '(min-width:900px) 34vw, 100vw')
+            + '</div></nav>')
 
 def work_btn(w, series, sizes, style='', cls=''):
     title = w.get('title')
