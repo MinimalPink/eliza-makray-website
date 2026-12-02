@@ -89,7 +89,7 @@ body = f'''
 
 <section class="cal-wrap cal-story" aria-labelledby="story-h">
   <div><span class="cal-eb">{S['eyebrow']}</span><h2 id="story-h">{S['title']}</h2>{''.join(f'<p>{t}</p>' for t in D['story'])}</div>
-  <figure>{pic('pigmentos', 'Frascos de pigmentos naturais no ateliê de Eliza Makray.', '(min-width:900px) 45vw, 100vw')}</figure>
+  <figure class="cal-cover">{pic('pigmentos', 'Capa do Calendário Musas 2027, por Eliza Makray: as doze musas em aquarela natural e colagem botânica.', '(min-width:900px) 45vw, 100vw')}</figure>
 </section>
 
 <section class="cal-inside" aria-labelledby="inside-h">

@@ -136,3 +136,5 @@
   .cal-badge{padding:.3rem .65rem}
   .cal-eb{gap:.5rem}
 }
+/* story image: the 2027 cover (print file), shown whole in its own A4 shape */
+.cal-story figure.cal-cover{aspect-ratio:1080/1527;border-radius:2px;box-shadow:0 30px 60px -30px rgba(23,21,18,.45),0 2px 6px rgba(23,21,18,.08);max-width:560px;justify-self:center;width:100%}
