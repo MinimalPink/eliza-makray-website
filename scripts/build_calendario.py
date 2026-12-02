@@ -65,6 +65,22 @@ facts = [('8ª', 'A oitava edição do calendário Musas'),
          ('12', 'Doze obras criadas especialmente para essa edição'),
          ('À mão', 'Aquarelas naturais e colagem com as plantas secas, em um processo cuidadosamente artesanal de feitio')]  # her words, from the video
 S = C['story']; ST = C['steps']; A = C['artist']
+PAGES = [('pagina-01', 'Capa do Calendário Musas 2027, por Eliza Makray.', 'Capa'),
+         ('pagina-02', 'Página de apresentação do Calendário Musas 2027.', 'Apresentação'),
+         ('pagina-03', 'Página sobre a artista e o processo criativo do Calendário Musas 2027.', 'A artista'),
+         ('pagina-04', 'Calendário Musas 2027, página de janeiro: uma das musas e o mês.', 'Janeiro'),
+         ('pagina-05', 'Calendário Musas 2027, página de fevereiro: uma das musas e o mês.', 'Fevereiro'),
+         ('pagina-06', 'Calendário Musas 2027, página de março: uma das musas e o mês.', 'Março'),
+         ('pagina-07', 'Calendário Musas 2027, página de abril: uma das musas e o mês.', 'Abril'),
+         ('pagina-08', 'Calendário Musas 2027, página de maio: uma das musas e o mês.', 'Maio'),
+         ('pagina-09', 'Calendário Musas 2027, página de junho: uma das musas e o mês.', 'Junho'),
+         ('pagina-10', 'Calendário Musas 2027, página de julho: uma das musas e o mês.', 'Julho'),
+         ('pagina-11', 'Calendário Musas 2027, página de agosto: uma das musas e o mês.', 'Agosto'),
+         ('pagina-12', 'Calendário Musas 2027, página de setembro: uma das musas e o mês.', 'Setembro'),
+         ('pagina-13', 'Calendário Musas 2027, página de outubro: uma das musas e o mês.', 'Outubro'),
+         ('pagina-14', 'Calendário Musas 2027, página de novembro: uma das musas e o mês.', 'Novembro'),
+         ('pagina-15', 'Calendário Musas 2027, página de dezembro: uma das musas e o mês.', 'Dezembro')]  # pages of the 2027 calendar (her print PDF)
+
 step_imgs = [(i['src'], i['width'], i['height'], i['alt']) for i in ST['images']] + [(f'{R[1:]}/capa-540.webp', 540, 960, 'Capa do Calendário Musas 2027.')]
 
 body = f'''
@@ -94,13 +110,8 @@ body = f'''
 
 <section class="cal-inside" aria-labelledby="inside-h">
   <div class="cal-wrap"><span class="cal-eb">Calendário Musas 2027</span><h2 id="inside-h">Por dentro do calendário</h2></div>
-  <div class="cal-shots" tabindex="0" role="group" aria-label="Fotos do Calendário Musas 2027">
-''' + ''.join(f'    <figure class="cal-shot"><div>{pic(n, a, "320px")}</div><figcaption>{c}</figcaption></figure>\n' for n, a, c in [
-    ('capa', 'Capa do Calendário Musas 2027, com as Musas ilustradas por Eliza Makray.', 'Capa'),
-    ('mes', 'Página de um mês do Calendário Musas 2027 aberta sobre a mesa.', 'Página do mês'),
-    ('artista', 'Página sobre a artista dentro do Calendário Musas 2027.', 'Sobre a artista'),
-    ('parede', 'O Calendário Musas 2027 pendurado na parede.', 'Na parede'),
-    ('musa', 'Aquarela natural da série Musas no ateliê.', 'Uma das Musas')]) + '''  </div>
+  <div class="cal-shots" tabindex="0" role="group" aria-label="Páginas do Calendário Musas 2027">
+''' + ''.join(f'    <figure class="cal-shot"><div>{pic(n, a, "(min-width:760px) 300px, 62vw")}</div><figcaption>{c}</figcaption></figure>\n' for n, a, c in PAGES) + '''  </div>
 </section>
 '''
 body += f'<section class="cal-wrap cal-steps" aria-labelledby="mtp-h"><span class="cal-eb">{ST["eyebrow"]}</span><h2 id="mtp-h">{ST["title"]}</h2><div class="cal-step-grid">'
