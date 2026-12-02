@@ -238,3 +238,10 @@ body.av-page :focus-visible,.vw :focus-visible{outline-color:#F1EADF}
 /* Obras pages: solid header instead of backdrop blur, so content animating under it costs nothing (Safari). */
 .site-header{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(241,234,223,.97)}
 body.av-page .site-header{background:rgba(20,18,15,.97)}
+/* phone menu on the dark Audiovisual page: dark too, so the light links stay readable */
+@media (max-width:820px){
+  body.av-page .nav-links{background:#14120f;color:#F1EADF}
+  body.av-page .nav-links > a[aria-current="page"]{color:#E8A79A}
+  body.av-page .nav-extra .btn{background:#F1EADF;border-color:#F1EADF;color:#14120f}
+}
+html.menu-open body.av-page .site-header{background:#14120f}

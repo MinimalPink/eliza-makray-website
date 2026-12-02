@@ -54,17 +54,47 @@
     var toggle = document.querySelector(".nav-toggle");
     var links = document.getElementById("nav-links");
     if (!toggle || !links) return;
-    toggle.addEventListener("click", function () {
-      var open = links.dataset.open === "true";
-      links.dataset.open = String(!open);
-      toggle.setAttribute("aria-expanded", String(!open));
+    var mq = window.matchMedia("(max-width: 820px)");
+
+    /* contact block at the bottom of the phone menu, copied from the footer (same links and labels) */
+    var wa = document.querySelector(".site-footer .btn-light[href*='wa.me']");
+    var socials = document.querySelectorAll(".site-footer a[href*='instagram.com/eliza_makray']");
+    if (wa || socials.length) {
+      var extra = document.createElement("div");
+      extra.className = "nav-extra";
+      if (wa) { var b = wa.cloneNode(true); b.dataset.label = "menu_whatsapp"; extra.appendChild(b); }
+      if (socials.length) {
+        var row = document.createElement("div"); row.className = "nav-extra-social";
+        socials.forEach(function (s) { row.appendChild(s.cloneNode(true)); });
+        extra.appendChild(row);
+      }
+      links.appendChild(extra);
+    }
+
+    function focusables() {
+      return [toggle].concat([].slice.call(links.querySelectorAll("a, button")));
+    }
+    function setOpen(open, returnFocus) {
+      links.dataset.open = String(open);
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+      document.documentElement.classList.toggle("menu-open", open && mq.matches);
+      if (open) { var first = links.querySelector("a"); if (first) first.focus({ preventScroll: true }); }
+      else if (returnFocus) toggle.focus({ preventScroll: true });
+    }
+    toggle.addEventListener("click", function () { setOpen(links.dataset.open !== "true", true); });
+    links.addEventListener("click", function (e) { if (e.target.closest("a")) setOpen(false, false); });
+    document.addEventListener("keydown", function (e) {
+      if (links.dataset.open !== "true" || !mq.matches) return;
+      if (e.key === "Escape") { setOpen(false, true); return; }
+      if (e.key === "Tab") {
+        var f = focusables(), i = f.indexOf(document.activeElement);
+        if (e.shiftKey && i <= 0) { f[f.length - 1].focus(); e.preventDefault(); }
+        else if (!e.shiftKey && i === f.length - 1) { f[0].focus(); e.preventDefault(); }
+      }
     });
-    links.querySelectorAll("a").forEach(function (a) {
-      a.addEventListener("click", function () {
-        links.dataset.open = "false";
-        toggle.setAttribute("aria-expanded", "false");
-      });
-    });
+    /* leaving phone width (rotation, resize) closes the menu */
+    (mq.addEventListener ? mq.addEventListener.bind(mq, "change") : mq.addListener.bind(mq))(function () { if (!mq.matches) setOpen(false, false); });
   });
 
   /* ============================================================
